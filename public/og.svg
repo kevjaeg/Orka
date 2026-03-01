@@ -1,0 +1,6 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='630'>
+  <rect width='1200' height='630' fill='#09090b'/>
+  <text x='600' y='280' text-anchor='middle' font-family='system-ui,sans-serif' font-size='72' font-weight='bold' fill='white'>Orka</text>
+  <text x='600' y='360' text-anchor='middle' font-family='system-ui,sans-serif' font-size='28' fill='#a1a1aa'>KI-Chatbot-Builder für den DACH-Raum</text>
+  <text x='600' y='410' text-anchor='middle' font-family='system-ui,sans-serif' font-size='18' fill='#71717a'>DSGVO-konform • EU-Hosting • Mistral AI</text>
+</svg>

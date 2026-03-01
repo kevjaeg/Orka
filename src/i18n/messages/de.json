@@ -1,0 +1,117 @@
+{
+  "metadata": {
+    "title": "Orka - KI-Chatbot-Builder f\u00fcr den DACH-Raum",
+    "description": "Erstelle DSGVO-konforme KI-Chatbots in unter 5 Minuten. Orka ist die SaaS-Plattform f\u00fcr intelligente Kundenkommunikation."
+  },
+  "nav": {
+    "features": "Features",
+    "pricing": "Preise",
+    "signIn": "Anmelden",
+    "signUp": "Kostenlos starten",
+    "dashboard": "Dashboard"
+  },
+  "hero": {
+    "title": "Dein KI-Chatbot in 5 Minuten",
+    "subtitle": "Erstelle DSGVO-konforme Chatbots, die deine Kunden begeistern. Trainiere sie mit deinen Daten \u2013 Website, PDFs oder FAQs.",
+    "cta": "Kostenlos starten",
+    "demo": "Live Demo"
+  },
+  "features": {
+    "title": "Warum Orka?",
+    "subtitle": "Alles was du brauchst, um deinen Kundenservice mit KI zu automatisieren.",
+    "gdpr": {
+      "title": "DSGVO-konform",
+      "description": "Alle Daten bleiben in der EU. Hosting auf Hetzner in Frankfurt, Datenbank bei Neon EU. Keine Daten\u00fcbertragung in Drittl\u00e4nder."
+    },
+    "integration": {
+      "title": "Einfache Integration",
+      "description": "Ein Script-Tag auf deiner Website und der Chatbot ist live. Keine Programmierkenntnisse erforderlich."
+    },
+    "ai": {
+      "title": "KI-powered",
+      "description": "Basiert auf modernsten Sprachmodellen von Mistral AI. Versteht Kontext, liefert pr\u00e4zise Antworten."
+    },
+    "analytics": {
+      "title": "Analytics Dashboard",
+      "description": "Verstehe, was deine Kunden fragen. Detaillierte Analysen, Gespr\u00e4chsverl\u00e4ufe und Optimierungsvorschl\u00e4ge."
+    }
+  },
+  "demo": {
+    "title": "Erlebe Orka in Aktion",
+    "subtitle": "Teste unseren Demo-Bot direkt hier. Stelle Fragen und sieh, wie Orka antwortet."
+  },
+  "pricing": {
+    "title": "Einfache, transparente Preise",
+    "subtitle": "Starte kostenlos und skaliere mit deinem Wachstum.",
+    "monthly": "/ Monat",
+    "free": {
+      "name": "Free",
+      "price": "Kostenlos",
+      "description": "Perfekt zum Ausprobieren",
+      "cta": "Kostenlos starten",
+      "features": [
+        "100 Nachrichten / Monat",
+        "1 Bot",
+        "Community Support",
+        "Orka Branding"
+      ]
+    },
+    "pro": {
+      "name": "Pro",
+      "price": "49",
+      "description": "F\u00fcr wachsende Unternehmen",
+      "cta": "14 Tage testen",
+      "popular": "Beliebt",
+      "features": [
+        "5.000 Nachrichten / Monat",
+        "5 Bots",
+        "E-Mail Support",
+        "Kein Branding",
+        "Analytics Dashboard"
+      ]
+    },
+    "business": {
+      "name": "Business",
+      "price": "149",
+      "description": "F\u00fcr Unternehmen mit hohem Volumen",
+      "cta": "Kontakt aufnehmen",
+      "features": [
+        "25.000 Nachrichten / Monat",
+        "Unbegrenzt Bots",
+        "Priorit\u00e4ts-Support",
+        "Kein Branding",
+        "Analytics Dashboard",
+        "Eigene Domain",
+        "SLA 99,9%"
+      ]
+    }
+  },
+  "footer": {
+    "product": "Produkt",
+    "legal": "Rechtliches",
+    "company": "Unternehmen",
+    "features": "Features",
+    "pricing": "Preise",
+    "privacy": "Datenschutz",
+    "imprint": "Impressum",
+    "terms": "AGB",
+    "copyright": "\u00a9 {year} Orka. Alle Rechte vorbehalten.",
+    "madeIn": "Made with \u2764 in Deutschland"
+  },
+  "legal": {
+    "lastUpdated": "Letzte Aktualisierung: {date}",
+    "courtesyTranslation": ""
+  },
+  "privacy": {
+    "title": "Datenschutzerkl\u00e4rung",
+    "description": "Datenschutzerkl\u00e4rung der Orka-Plattform gem\u00e4\u00df DSGVO."
+  },
+  "imprint": {
+    "title": "Impressum",
+    "description": "Impressum gem\u00e4\u00df \u00a75 TMG."
+  },
+  "terms": {
+    "title": "Allgemeine Gesch\u00e4ftsbedingungen",
+    "description": "Nutzungsbedingungen der Orka-Plattform."
+  }
+}

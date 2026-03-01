@@ -1,0 +1,117 @@
+{
+  "metadata": {
+    "title": "Orka - AI Chatbot Builder for the DACH Region",
+    "description": "Create GDPR-compliant AI chatbots in under 5 minutes. Orka is the SaaS platform for intelligent customer communication."
+  },
+  "nav": {
+    "features": "Features",
+    "pricing": "Pricing",
+    "signIn": "Sign In",
+    "signUp": "Get Started Free",
+    "dashboard": "Dashboard"
+  },
+  "hero": {
+    "title": "Your AI Chatbot in 5 Minutes",
+    "subtitle": "Create GDPR-compliant chatbots that delight your customers. Train them with your data \u2013 websites, PDFs, or FAQs.",
+    "cta": "Get Started Free",
+    "demo": "Live Demo"
+  },
+  "features": {
+    "title": "Why Orka?",
+    "subtitle": "Everything you need to automate your customer service with AI.",
+    "gdpr": {
+      "title": "GDPR-Compliant",
+      "description": "All data stays in the EU. Hosted on Hetzner in Frankfurt, database at Neon EU. No data transfers to third countries."
+    },
+    "integration": {
+      "title": "Easy Integration",
+      "description": "One script tag on your website and the chatbot is live. No coding skills required."
+    },
+    "ai": {
+      "title": "AI-Powered",
+      "description": "Built on state-of-the-art language models from Mistral AI. Understands context, delivers precise answers."
+    },
+    "analytics": {
+      "title": "Analytics Dashboard",
+      "description": "Understand what your customers are asking. Detailed analytics, conversation histories, and optimization suggestions."
+    }
+  },
+  "demo": {
+    "title": "See Orka in Action",
+    "subtitle": "Try our demo bot right here. Ask questions and see how Orka responds."
+  },
+  "pricing": {
+    "title": "Simple, Transparent Pricing",
+    "subtitle": "Start for free and scale with your growth.",
+    "monthly": "/ month",
+    "free": {
+      "name": "Free",
+      "price": "Free",
+      "description": "Perfect for trying out",
+      "cta": "Get Started Free",
+      "features": [
+        "100 messages / month",
+        "1 bot",
+        "Community support",
+        "Orka branding"
+      ]
+    },
+    "pro": {
+      "name": "Pro",
+      "price": "49",
+      "description": "For growing businesses",
+      "cta": "Try 14 Days Free",
+      "popular": "Popular",
+      "features": [
+        "5,000 messages / month",
+        "5 bots",
+        "Email support",
+        "No branding",
+        "Analytics dashboard"
+      ]
+    },
+    "business": {
+      "name": "Business",
+      "price": "149",
+      "description": "For high-volume businesses",
+      "cta": "Contact Us",
+      "features": [
+        "25,000 messages / month",
+        "Unlimited bots",
+        "Priority support",
+        "No branding",
+        "Analytics dashboard",
+        "Custom domain",
+        "SLA 99.9%"
+      ]
+    }
+  },
+  "footer": {
+    "product": "Product",
+    "legal": "Legal",
+    "company": "Company",
+    "features": "Features",
+    "pricing": "Pricing",
+    "privacy": "Privacy Policy",
+    "imprint": "Legal Notice",
+    "terms": "Terms of Service",
+    "copyright": "\u00a9 {year} Orka. All rights reserved.",
+    "madeIn": "Made with \u2764 in Germany"
+  },
+  "legal": {
+    "lastUpdated": "Last updated: {date}",
+    "courtesyTranslation": "This is a courtesy translation. The German version is legally binding."
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "description": "Privacy policy of the Orka platform in accordance with GDPR."
+  },
+  "imprint": {
+    "title": "Legal Notice",
+    "description": "Legal notice in accordance with \u00a75 TMG."
+  },
+  "terms": {
+    "title": "Terms of Service",
+    "description": "Terms of use for the Orka platform."
+  }
+}

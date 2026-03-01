@@ -1,0 +1,19 @@
+# Docker Compose for local development services.
+# Run: docker compose up crawl4ai
+
+services:
+  crawl4ai:
+    image: unclecode/crawl4ai:latest
+    container_name: orka-crawl4ai
+    ports:
+      - "11235:11235"
+    environment:
+      - CRAWL4AI_API_TOKEN=${CRAWL4AI_API_TOKEN:-}
+    restart: unless-stopped
+    # Health check to verify the service is ready
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:11235/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s
